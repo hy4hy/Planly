@@ -14,7 +14,7 @@ tracking, and nothing leaves your device unless you turn sync on.
 
 <img src="docs/drag.gif" width="260" align="right" alt="Dragging a task to a new time">
 
-- **Day** — a vertical timeline where each task is a block as tall as its duration. Tap a time to add, drag to move, pull the bottom edge to resize. Overlaps split into columns. A list view shows the same day as rows with free windows between tasks.
+- **Day** — a vertical timeline where each task is a block as tall as its duration. Long titles wrap to two lines, and wherever the text still doesn't fit a handle appears along the bottom edge of the card: tapping it expands the task in place, notes included. Tap a time to add, drag to move, pull the bottom edge to resize. Overlaps split into columns. A list view shows the same day as rows with free windows between tasks.
 - **Repeats** — every day or chosen weekdays. Edits apply to one day; "apply to all future" pushes them down the series.
 - **Calendar** — tap the date to open a month view; days with tasks are underlined.
 - **Tasks** — things without a time, in folders you create, with four priorities; the top one, *Urgent*, frames the task in bright red wherever it appears. Deleting a non-empty folder asks whether to keep its tasks in the main list or remove them with it. Drag to reorder or change priority; schedule into a free window or automatically.
@@ -273,6 +273,7 @@ create the same day independently converge on one record.
 ./build.sh            # src/ → index.html + dist/
 ./deploy.sh           # build + wrangler pages deploy
 python3 make_icons.py # regenerate icons/
+python3 tools/test/note-keys.py  # regression test (needs playwright + Chrome)
 ```
 
 `build.sh` stamps the build time into the settings screen and `version.txt`;

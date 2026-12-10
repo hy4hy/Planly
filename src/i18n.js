@@ -270,7 +270,8 @@ var PLANLY_I18N = {
   "Перенести задачи в общий список": "Move tasks to the main list",
   "Удалить вместе с задачами": "Delete the folder and its tasks",
   "Папка и задачи удалены": "Folder and tasks deleted",
-  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Either choice can be undone right away from the toast below."
+  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Either choice can be undone right away from the toast below.",
+  "Показать полностью": "Show full text"
  },
  "es": {
   "только по приглашению": "solo por invitación en este servidor",
@@ -541,7 +542,8 @@ var PLANLY_I18N = {
   "Перенести задачи в общий список": "Mover las tareas a la lista general",
   "Удалить вместе с задачами": "Eliminar la carpeta y sus tareas",
   "Папка и задачи удалены": "Carpeta y tareas eliminadas",
-  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Cualquiera de las dos opciones se puede deshacer al instante desde el aviso de abajo."
+  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Cualquiera de las dos opciones se puede deshacer al instante desde el aviso de abajo.",
+  "Показать полностью": "Ver texto completo"
  },
  "de": {
   "только по приглашению": "auf diesem Server nur auf Einladung",
@@ -812,7 +814,8 @@ var PLANLY_I18N = {
   "Перенести задачи в общий список": "Aufgaben in die Hauptliste verschieben",
   "Удалить вместе с задачами": "Ordner samt Aufgaben löschen",
   "Папка и задачи удалены": "Ordner und Aufgaben gelöscht",
-  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Beide Varianten lassen sich unten sofort rückgängig machen."
+  "Любой из вариантов можно сразу отменить подсказкой внизу.": "Beide Varianten lassen sich unten sofort rückgängig machen.",
+  "Показать полностью": "Ganzen Text zeigen"
  },
  "zh": {
   "только по приглашению": "此服务器仅限邀请",
@@ -1076,7 +1079,8 @@ var PLANLY_I18N = {
   "Перенести задачи в общий список": "把任务移到总列表",
   "Удалить вместе с задачами": "连同任务一起删除",
   "Папка и задачи удалены": "文件夹及任务已删除",
-  "Любой из вариантов можно сразу отменить подсказкой внизу.": "两种选择都可以通过下方提示立即撤销。"
+  "Любой из вариантов можно сразу отменить подсказкой внизу.": "两种选择都可以通过下方提示立即撤销。",
+  "Показать полностью": "显示完整内容"
  },
  "hi": {
   "только по приглашению": "इस सर्वर पर केवल आमंत्रण से",
@@ -1347,6 +1351,7 @@ var PLANLY_I18N = {
   "Перенести задачи в общий список": "कार्यों को मुख्य सूची में भेजें",
   "Удалить вместе с задачами": "फ़ोल्डर और उसके कार्य हटाएँ",
   "Папка и задачи удалены": "फ़ोल्डर और कार्य हटाए गए",
-  "Любой из вариантов можно сразу отменить подсказкой внизу.": "दोनों विकल्प नीचे दिए संकेत से तुरंत पूर्ववत किए जा सकते हैं।"
+  "Любой из вариантов можно сразу отменить подсказкой внизу.": "दोनों विकल्प नीचे दिए संकेत से तुरंत पूर्ववत किए जा सकते हैं।",
+  "Показать полностью": "पूरा पाठ दिखाएँ"
  }
 };
